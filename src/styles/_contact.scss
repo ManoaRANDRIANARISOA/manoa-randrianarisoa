@@ -149,6 +149,17 @@
       font-size: 0.78rem;
       line-height: 1.55;
       color: var(--text-2);
+
+      a {
+        color: inherit;
+        font-weight: 600;
+        text-decoration: underline;
+        text-underline-offset: 2px;
+
+        &:hover {
+          color: var(--accent, var(--text-1));
+        }
+      }
     }
   }
 }

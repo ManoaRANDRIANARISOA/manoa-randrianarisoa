@@ -509,8 +509,9 @@ const STRINGS = {
   },
   'contact.billingLabel': { fr: 'Cadre de facturation', en: 'Invoicing framework' },
   'contact.billingValue': {
-    fr: 'Missi Innovation — entreprise individuelle immatriculée à Madagascar · identifiants fiscaux (NIF / STAT) communiqués sur demande, dans le cadre contractuel',
-    en: 'Missi Innovation — sole proprietorship registered in Madagascar · tax identifiers (NIF / STAT) provided on request, within the contractual framework'
+    html: true,
+    fr: '<a href="https://missi-innovation.web.app/" target="_blank" rel="noopener">Missi Innovation</a> — entreprise individuelle immatriculée à Madagascar · identifiants fiscaux (NIF / STAT) communiqués sur demande, dans le cadre contractuel',
+    en: '<a href="https://missi-innovation.web.app/" target="_blank" rel="noopener">Missi Innovation</a> — sole proprietorship registered in Madagascar · tax identifiers (NIF / STAT) provided on request, within the contractual framework'
   },
   'contact.formAria': { fr: 'Formulaire de contact', en: 'Contact form' },
   'contact.formNote': {
